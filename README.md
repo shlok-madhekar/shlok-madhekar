@@ -5,7 +5,7 @@
 - 🔭 I’m currently working on [probe0](https://probe0.xyz) — the proxy layer for AI coding agents, it shows what each call costs, caches repeats, and caps your spend
 
 
-- 🛠️ I also run [HackPilot](https://www.hackpilot.io) and organize hackathons
+- 🛠️ I also run [HackPilot](https://www.hackpilot.io) and organize hackathons. Over 11k users as of writing this.
 
 
 - 🌱 I’m currently learning **PyTorch, Nginx, LLM Training**
